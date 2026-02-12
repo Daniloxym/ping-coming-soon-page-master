@@ -33,7 +33,7 @@ function App() {
           <div className='flex flex-col gap-2 md:flex-1'>
             <input
               placeholder='Your email address'
-              type='text'
+              type='email'
               className={`' outline-none  rounded-[28px] py-2 md:py-4 px-4 border border-gray-300 text-blue-200' ${error ? 'border-red-500' : ''}`}
               value={input}
               onChange={(e) => handleInput(e)}
@@ -57,17 +57,17 @@ function App() {
           {' '}
           <div className='flex gap-4 mt-10 items-center'>
             {' '}
-            <div className='p-2 border-blue-500 border rounded-full cursor-pointer hover:bg-blue-500 transition-colors group'>
+            <a href='#' aria-label='facebook' className='p-2 border-blue-500 border rounded-full cursor-pointer hover:bg-blue-500 transition-colors group'>
               {' '}
               <FaFacebookF className='text-blue-500 group-hover:text-white' />{' '}
-            </div>{' '}
-            <div className='p-2 border-blue-500 border rounded-full cursor-pointer hover:bg-blue-500 transition-colors group'>
+            </a>{' '}
+            <a href='#' aria-label='twitter' className='p-2 border-blue-500 border rounded-full cursor-pointer hover:bg-blue-500 transition-colors group'>
               {' '}
               <FaTwitter className='text-blue-500 group-hover:text-white' />
-            </div>
-            <div className='p-2 border-blue-500 border rounded-full cursor-pointer hover:bg-blue-500 transition-colors group'>
+            </a>
+            <a href='#' aria-label='instagram' className='p-2 border-blue-500 border rounded-full cursor-pointer hover:bg-blue-500 transition-colors group'>
               <RiInstagramFill className='text-blue-500 group-hover:text-white' />
-            </div>
+            </a>
           </div>
           <span className='text-center text-gray-400 text-xs md:text-sm lg:text-md '>
             Copyright Ping. All rights reserved.
